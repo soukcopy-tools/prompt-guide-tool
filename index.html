@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مولد برومبت موجّه | اكتب فكرتك صح للذكاء الاصطناعي ووفّر التوكنز</title>
+<meta name="description" content="أداة مجانية توجهك بأسئلة قصيرة واختيارات جاهزة مع شرح فايدة كل اختيار، وتطلع برومبت قصير ومفصل لأي فكرة أو مشروع أو دردشة. من غير تسجيل، وتشتغل على جهازك.">
+<meta name="keywords" content="مولد برومبت, كتابة برومبت, برومبت جاهز, توجيه الذكاء الاصطناعي, توفير التوكنز, شرح فكرة مشروع, prompt generator, guided prompt builder, ai prompt maker, prompt engineering arabic">
+<link rel="canonical" href="https://soukcopy-tools.github.io/prompt-guide-tool/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مولد برومبت موجّه — وضّح فكرتك من أول مرة">
+<meta property="og:description" content="أسئلة قصيرة باختيارات جاهزة وشرح فايدة كل اختيار، والنتيجة برومبت قصير ومفصل جاهز للنسخ لأي فكرة أو مشروع أو دردشة.">
+<meta property="og:url" content="https://soukcopy-tools.github.io/prompt-guide-tool/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"مولد برومبت موجّه","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Guided prompt generator with short questions, ready choices and benefit explanations. Outputs a short and a detailed prompt for any idea, project or chat."}
+</script>
+<style>
+:root{--bg:#eef2f1;--card:#fff;--ink:#12302b;--mute:#566e69;--line:#cddad6;--good:#0b7a53;--bad:#b3362b;--accent:#0b7a53;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a18;--card:#162724;--ink:#e6f1ee;--mute:#9db5af;--line:#2c433e;--good:#4fd1a0;--bad:#ff8a7d;--accent:#4fd1a0;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+main{max-width:880px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--mute);margin:.2em 0 1em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.step{font-size:.85rem;color:var(--mute);font-weight:700}
+h2{font-size:1.15rem;margin:.2em 0 .3em}
+.why{color:var(--mute);font-size:.95rem;margin:.2em 0 .8em}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.choice{border:1.5px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;background:transparent;color:var(--ink);text-align:right;font:inherit;width:100%}
+.choice b{display:block;font-size:1rem}
+.choice span{color:var(--mute);font-size:.88rem;display:block;margin-top:2px}
+.choice[aria-pressed="true"]{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:-2px}
+textarea,input[type=text]{width:100%;padding:11px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+label{display:block;font-weight:700;margin:.7em 0 .3em}
+.hint{color:var(--mute);font-size:.88rem}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+button.act{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:11px 18px;font:inherit;font-weight:700;cursor:pointer}
+@media(prefers-color-scheme:dark){button.act{color:#0e1a18}}
+button.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 18px;font:inherit;font-weight:700;cursor:pointer}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;font:inherit;font-size:.95rem}
+.meter{height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--good);width:0;transition:width .3s}
+.warn{color:var(--bad);font-weight:700}
+.ok{color:var(--good);font-weight:700}
+details{margin:.5em 0}
+summary{cursor:pointer;font-weight:700}
+footer{color:var(--mute);font-size:.9rem;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+<h1>مولد برومبت موجّه</h1>
+<p class="sub">مش عارف تشرح فكرتك للذكاء الاصطناعي؟ جاوب أسئلة قصيرة، وكل اختيار مكتوب جنبه هيفيدك إزاي. في الآخر تاخد برومبت قصير ومفصل جاهزين للنسخ — توضح من أول مرة، وما تحرقش توكنز في الشرح المتكرر.</p>
+
+<section class="card">
+<div class="step">خطوة 1 من 7</div>
+<h2>فكرتك أو مشروعك عن إيه؟</h2>
+<p class="why">ليه بنسأل؟ جملة واحدة واضحة عن الفكرة هي أهم سطر في البرومبت كله، وبدونها الذكاء الاصطناعي بيخمّن ويرد رد عام.</p>
+<label for="idea">اكتب الفكرة بجملة أو جملتين، بكلامك العادي</label>
+<textarea id="idea" rows="3" placeholder="مثال: عاوز أبيع منتجات رقمية للبائعين على الإنترنت ومش عارف أبدأ منين"></textarea>
+<label for="context">معلومات عندك فعلًا (اختياري)</label>
+<textarea id="context" rows="2" placeholder="مثال: معايا ميزانية صغيرة، ووقتي ساعتين في اليوم، وجربت كذا قبل كدة"></textarea>
+<p class="hint">فايدتها: كل ما تقوله اللي عندك فعلًا، ما يقترحش حاجات جربتها أو ما تناسبكش، فتختصر رايح جاي كتير.</p>
+</section>
+
+<section class="card">
+<div class="step">خطوة 2 من 7</div>
+<h2>ده نوعه إيه؟</h2>
+<p class="why">ليه بنسأل؟ نوع المهمة بيغيّر طريقة التفكير: المشروع محتاج خطة، والسؤال محتاج إجابة، والمحتوى محتاج صياغة.</p>
+<div class="choices" id="type"></div>
+</section>
+
+<section class="card">
+<div class="step">خطوة 3 من 7</div>
+<h2>عاوز تطلع بإيه في الآخر؟</h2>
+<p class="why">ليه بنسأل؟ لو ما حددتش النتيجة، هيديك كلام عام. تحديد النتيجة بيخليه يركز على اللي هتستخدمه فعلًا.</p>
+<div class="choices" id="goal"></div>
+</section>
+
+<section class="card">
+<div class="step">خطوة 4 من 7</div>
+<h2>مين هيستخدم النتيجة؟</h2>
+<p class="why">ليه بنسأل؟ الكلام لعميل غير الكلام ليك، والمبتدئ محتاج تبسيط الخبير ما يحتاجوش.</p>
+<div class="choices" id="audience"></div>
+</section>
+
+<section class="card">
+<div class="step">خطوة 5 من 7</div>
+<h2>تحب الرد يبقى شكله إيه؟</h2>
+<p class="why">ليه بنسأل؟ شكل الرد بيوفّر عليك إعادة الصياغة. الخطوات للتنفيذ، والجدول للمقارنة، والنص الجاهز للنشر على طول.</p>
+<div class="choices" id="format"></div>
+</section>
+
+<section class="card">
+<div class="step">خطوة 6 من 7</div>
+<h2>إيه حدودك؟</h2>
+<p class="why">ليه بنسأل؟ الحدود بتمنع اقتراحات ما تقدرش عليها، زي ميزانية كبيرة أو أدوات مدفوعة، فما تضيعش وقتك في حلول مش ليك.</p>
+<div class="choices" id="limits"></div>
+<label for="avoid">حاجة مش عاوزها خالص (اختياري)</label>
+<input type="text" id="avoid" placeholder="مثال: من غير إعلانات مدفوعة، ومن غير كلام إنجليزي كتير">
+</section>
+
+<section class="card">
+<div class="step">خطوة 7 من 7</div>
+<h2>أسلوب الكلام وطوله؟</h2>
+<p class="why">ليه بنسأل؟ الأسلوب والطول بيحددوا حجم الرد. رد قصير واضح أرخص في التوكنز وأسهل في التنفيذ من مقال طويل.</p>
+<div class="choices" id="tone"></div>
+<div class="btns">
+<button class="act" id="make" type="button">اعمل البرومبت</button>
+<button class="ghost" id="reset" type="button">ابدأ من جديد</button>
+</div>
+<p id="msg" role="status"></p>
+</section>
+
+<section class="card" id="out" hidden>
+<h2>البرومبت القصير</h2>
+<p class="why">للاستخدام السريع اليومي. كلمات أقل = توكنز أقل، ولسه واضح.</p>
+<pre id="shortOut"></pre>
+<div class="btns"><button class="act" type="button" data-copy="shortOut">انسخ القصير</button></div>
+<h2 style="margin-top:1.2em">البرومبت المفصل</h2>
+<p class="why">للمشاريع المهمة أو أول مرة تشرح الفكرة. تفاصيل أكتر = تخمين أقل ورد أدق.</p>
+<pre id="longOut"></pre>
+<div class="btns">
+<button class="act" type="button" data-copy="longOut">انسخ المفصل</button>
+<button class="ghost" id="download" type="button">نزّل الاتنين ملف</button>
+</div>
+<h2 style="margin-top:1.2em">درجة وضوح فكرتك</h2>
+<div class="meter" aria-hidden="true"><i id="meterBar"></i></div>
+<p id="scoreText"></p>
+<p class="hint">دي درجة إرشادية من إجاباتك هنا، مش قياس رسمي. كل ما تكمل اختيارات ومعلومات، البرومبت يبقى أوضح والرد أقرب للي عاوزه.</p>
+</section>
+
+<section class="card">
+<h2>إزاي توفّر توكنز فعلًا؟</h2>
+<details><summary>ابدأ بالقصير، وكبّر بس لو احتجت</summary><p>البرومبت القصير كفاية لمعظم المهام اليومية. المفصل خليه للمشاريع الكبيرة أو لما الرد الأول يطلع عام.</p></details>
+<details><summary>قول اللي عندك مرة واحدة</summary><p>الميزانية والوقت واللي جربته قبل كدة لو اتقالوا في الأول، ما هتضطرش تصحح كل اقتراح في رسالة لوحده.</p></details>
+<details><summary>اطلب خطوة واحدة في المرة</summary><p>بدل خطة كاملة طويلة ممكن ما تنفذهاش، اطلب أول خطوة بس، وبعد ما تخلصها كمل. كدة الردود أقصر وأنفع.</p></details>
+<details><summary>ما تبعتش كلمات سر أو أكواد</summary><p>البرومبت مش محتاج أي بيانات حساسة. ما تكتبش كلمة سر أو كود تحقق أو بيانات بنكية في أي دردشة.</p></details>
+</section>
+
+<footer>
+<p>أداة مجانية تشتغل على جهازك بالكامل: إجاباتك ما بتتبعتش لأي مكان، ومفيش تسجيل ولا تتبع. البرومبت الناتج صياغة مساعدة، راجعه قبل ما تستخدمه، خصوصًا في قرارات الفلوس أو الشغل.</p>
+</footer>
+</main>
+
+<script>
+"use strict";
+var GROUPS = {
+  type: [
+    ["مشروع أو فكرة شغل", "هيفيدك: يخليه يفكر كخطة وخطوات وفلوس، مش كلام نظري.", "مشروع"],
+    ["سؤال عاوز أفهمه", "هيفيدك: يشرح ببساطة وبمثال، بدل تعريف معقد.", "سؤال للفهم"],
+    ["محتوى أو كتابة", "هيفيدك: يركز على الصياغة والجمهور، مش على التحليل.", "محتوى وكتابة"],
+    ["حل مشكلة واقفة معايا", "هيفيدك: يدور على السبب والحل العملي، مش يعيد وصف المشكلة.", "حل مشكلة"],
+    ["تعلم مهارة جديدة", "هيفيدك: يقسمها لخطوات صغيرة على قد وقتك.", "تعلم مهارة"],
+    ["دردشة ونقاش", "هيفيدك: يبقى حوار رايح جاي، مش محاضرة من طرف واحد.", "دردشة ونقاش"]
+  ],
+  goal: [
+    ["خطة خطوات أبدأ بيها", "هيفيدك: تطلع بحاجة تنفذها النهاردة، مش أفكار عامة.", "خطة خطوات عملية مرتبة أبدأ بيها"],
+    ["قرار: أختار إيه؟", "هيفيدك: يقارن الاختيارات ويقولك ترجيحه وسببه.", "مقارنة بين الاختيارات وترجيح واحد مع السبب"],
+    ["نص جاهز أستخدمه", "هيفيدك: تاخد كلام جاهز للنسخ والنشر على طول.", "نص جاهز للاستخدام مباشرة"],
+    ["فهم الموضوع من الصفر", "هيفيدك: يبني الفهم واحدة واحدة من غير ما يفترض إنك عارف.", "شرح من الصفر بمثال بسيط"],
+    ["تحسين حاجة موجودة", "هيفيدك: يصلح اللي عندك بدل ما يبدأ من الأول.", "تحسين الموجود مع توضيح إيه اتغير وليه"],
+    ["أفكار جديدة أختار منها", "هيفيدك: تشوف اختيارات كتير بسرعة وبعدين تضيق.", "قائمة أفكار متنوعة أختار منها"]
+  ],
+  audience: [
+    ["أنا شخصيًا", "هيفيدك: يكلمك على قد مستواك ووقتك.", "ليّا أنا شخصيًا"],
+    ["عملاء أو جمهور", "هيفيدك: يصيغ بلغة اللي هيقرأ، مش بلغتك أنت.", "لعملاء أو جمهور هيقرأ النتيجة"],
+    ["فريق شغل", "هيفيدك: يبقى واضح وقابل للتنفيذ من غير شرح إضافي.", "لفريق شغل هينفذ"],
+    ["مبتدئين خالص", "هيفيدك: تبسيط كامل ومن غير مصطلحات معقدة.", "لمبتدئين خالص"]
+  ],
+  format: [
+    ["خطوات مرقمة", "هيفيدك: تعرف تبدأ منين وتكمل إزاي.", "خطوات مرقمة قصيرة"],
+    ["جدول مقارنة", "هيفيدك: تشوف الفرق بين الاختيارات في نظرة واحدة.", "جدول مقارنة"],
+    ["نقط مختصرة", "هيفيدك: قراءة سريعة وتوكنز أقل.", "نقط مختصرة"],
+    ["نص كامل جاهز", "هيفيدك: تنسخ وتستخدم من غير تعديل كبير.", "نص كامل جاهز للنسخ"],
+    ["أسئلة الأول وبعدين إجابة", "هيفيدك: لو فكرتك لسه مش كاملة، يسألك قبل ما يخمّن.", "اسألني أسئلة توضيحية الأول لو ناقصك معلومة مهمة، وبعدين جاوب"]
+  ],
+  limits: [
+    ["ميزانية صغيرة أو صفر", "هيفيدك: يقترح حلول مجانية أو رخيصة بس.", "ميزانية صغيرة أو صفر"],
+    ["وقتي قليل", "هيفيدك: يختصر ويبدأ بالأهم.", "وقت قليل، فابدأ بالأهم"],
+    ["مبتدئ ومش تقني", "هيفيدك: من غير مصطلحات ومن غير افتراض خبرة.", "أنا مبتدئ ومش تقني"],
+    ["عاوز نتيجة سريعة", "هيفيدك: أسرع طريق عملي، حتى لو مش الكامل.", "عاوز أسرع نتيجة عملية"],
+    ["مفيش حدود معينة", "هيفيدك: حرية كاملة في الاقتراحات.", ""]
+  ],
+  tone: [
+    ["بسيط ومباشر، رد قصير", "هيفيدك: أقل توكنز وأوضح تنفيذ.", "بكلام بسيط ومباشر ورد قصير"],
+    ["ودود وبيشجع", "هيفيدك: مناسب لو الموضوع جديد عليك ومحتاج دفعة.", "بأسلوب ودود ومشجع"],
+    ["احترافي ورسمي", "هيفيدك: مناسب للشغل والعملاء.", "بأسلوب احترافي"],
+    ["مفصل وبيشرح ليه", "هيفيدك: تفهم السبب ورا كل خطوة، بس رد أطول.", "بشرح مفصل مع سبب كل خطوة"]
+  ]
+};
+var picked = {};
+function buildChoices(id) {
+  var box = document.getElementById(id);
+  GROUPS[id].forEach(function (item, i) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "choice";
+    b.setAttribute("aria-pressed", "false");
+    var title = document.createElement("b");
+    title.textContent = item[0];
+    var benefit = document.createElement("span");
+    benefit.textContent = item[1];
+    b.appendChild(title);
+    b.appendChild(benefit);
+    b.addEventListener("click", function () {
+      picked[id] = item[2];
+      Array.prototype.forEach.call(box.children, function (c) { c.setAttribute("aria-pressed", "false"); });
+      b.setAttribute("aria-pressed", "true");
+    });
+    box.appendChild(b);
+  });
+}
+Object.keys(GROUPS).forEach(buildChoices);
+
+function clean(s) { return (s || "").trim().replace(/\s+/g, " "); }
+
+function makePrompts() {
+  var idea = clean(document.getElementById("idea").value);
+  var context = clean(document.getElementById("context").value);
+  var avoid = clean(document.getElementById("avoid").value);
+  var msg = document.getElementById("msg");
+  if (!idea) {
+    msg.textContent = "اكتب فكرتك الأول في خطوة 1، حتى لو بجملة واحدة بسيطة.";
+    msg.className = "warn";
+    document.getElementById("idea").focus();
+    return null;
+  }
+  msg.textContent = "";
+  msg.className = "";
+
+  var type = picked.type || "مشروع";
+  var goal = picked.goal || "خطة خطوات عملية مرتبة أبدأ بيها";
+  var audience = picked.audience || "ليّا أنا شخصيًا";
+  var format = picked.format || "خطوات مرقمة قصيرة";
+  var limits = picked.limits || "";
+  var tone = picked.tone || "بكلام بسيط ومباشر ورد قصير";
+
+  var shortParts = [
+    "أنا شغال على " + type + ": " + idea + ".",
+    "عاوز " + goal + "، والنتيجة " + audience + ".",
+    "الرد يكون " + format + "، " + tone + "."
+  ];
+  if (context) shortParts.push("معلومات عندي: " + context + ".");
+  if (limits) shortParts.push("حدودي: " + limits + ".");
+  if (avoid) shortParts.push("تجنب: " + avoid + ".");
+  var shortPrompt = shortParts.join(" ");
+
+  var lines = [
+    "عاوز مساعدتك في " + type + "، وهشرحلك كل حاجة من الأول عشان ما تخمّنش:",
+    "",
+    "الفكرة: " + idea,
+    "النتيجة اللي عاوز أطلع بيها: " + goal,
+    "النتيجة دي " + audience,
+    "شكل الرد: " + format,
+    "الأسلوب: " + tone
+  ];
+  if (context) lines.push("معلومات عندي فعلًا: " + context);
+  if (limits) lines.push("حدودي: " + limits);
+  if (avoid) lines.push("تجنب تمامًا: " + avoid);
+  lines.push(
+    "",
+    "قواعد مهمة:",
+    "1. لو ناقصاك معلومة هتغيّر الإجابة، اسألني عنها الأول بدل ما تخمّن.",
+    "2. ابدأ بأهم خطوة عملية أقدر أنفذها دلوقتي، وقولي ليه هي الأهم في سطر واحد.",
+    "3. ما تكررش كلامي، وما تطوّلش من غير فايدة.",
+    "4. لو في اختيارين، قارن بينهم بسرعة ورجّح واحد مع السبب.",
+    "5. اختم بسؤال واحد: أكمل في أنهي اتجاه؟"
+  );
+  var longPrompt = lines.join("\n");
+
+  var score = 30;
+  if (idea.length >= 30) score += 15;
+  if (context) score += 15;
+  ["type", "goal", "audience", "format", "limits", "tone"].forEach(function (k) {
+    if (picked[k] !== undefined) score += 6;
+  });
+  if (avoid) score += 4;
+  if (score > 100) score = 100;
+
+  return { shortPrompt: shortPrompt, longPrompt: longPrompt, score: score };
+}
+
+document.getElementById("make").addEventListener("click", function () {
+  var r = makePrompts();
+  if (!r) return;
+  document.getElementById("shortOut").textContent = r.shortPrompt;
+  document.getElementById("longOut").textContent = r.longPrompt;
+  document.getElementById("meterBar").style.width = r.score + "%";
+  var note = r.score >= 85 ? "فكرتك واضحة جدًا، البرومبت جاهز."
+    : r.score >= 60 ? "واضحة كويس. لو زودت معلوماتك الحالية هتبقى أدق."
+    : "لسه عامة شوية. كمّل الاختيارات واكتب اللي عندك فعلًا عشان الرد ما يبقاش عام.";
+  document.getElementById("scoreText").textContent = "الوضوح: " + r.score + " من 100 — " + note;
+  var out = document.getElementById("out");
+  out.hidden = false;
+  out.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+document.getElementById("reset").addEventListener("click", function () {
+  ["idea", "context", "avoid"].forEach(function (id) { document.getElementById(id).value = ""; });
+  picked = {};
+  Array.prototype.forEach.call(document.querySelectorAll(".choice"), function (c) { c.setAttribute("aria-pressed", "false"); });
+  document.getElementById("out").hidden = true;
+  document.getElementById("msg").textContent = "";
+});
+
+Array.prototype.forEach.call(document.querySelectorAll("[data-copy]"), function (btn) {
+  btn.addEventListener("click", function () {
+    var text = document.getElementById(btn.getAttribute("data-copy")).textContent;
+    function done() {
+      var old = btn.textContent;
+      btn.textContent = "اتنسخ ✓";
+      setTimeout(function () { btn.textContent = old; }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  });
+});
+function fallbackCopy(text) {
+  var ta = document.createElement("textarea");
+  ta.value = text;
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand("copy"); } catch (e) { /* clipboard unavailable */ }
+  document.body.removeChild(ta);
+}
+
+document.getElementById("download").addEventListener("click", function () {
+  var text = "البرومبت القصير:\n" + document.getElementById("shortOut").textContent +
+    "\n\nالبرومبت المفصل:\n" + document.getElementById("longOut").textContent + "\n";
+  var blob = new Blob([text], { type: "text/plain;charset=utf-8" });
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "prompt.txt";
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+});
+</script>
+</body>
+</html>
